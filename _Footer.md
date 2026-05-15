@@ -1,1 +1,1 @@
-[Teleemix](https://github.com/asupersheep/teleemix) — MIT License — Built with ❤️ and Rust by [asupersheep](https://github.com/asupersheep) — [Report an issue](https://github.com/asupersheep/teleemix/issues)
+[Teleemix](https://github.com/asupersheep/teleemix) Built with ❤️ and Rust by [asupersheep](https://github.com/asupersheep) — [Report an issue](https://github.com/asupersheep/teleemix/issues)
